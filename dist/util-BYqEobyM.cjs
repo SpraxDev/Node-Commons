@@ -1,5 +1,5 @@
-const require_rolldown_runtime = require("./rolldown-runtime-C0BPl7ul.cjs");
-//#region src/util/ByteUtils.ts
+const require_rolldown_runtime = require("./rolldown-runtime-BW-eSwOZ.cjs");
+// src/util/ByteUtils.ts
 var ByteUtils = class {
 	/**
 	* The returned Buffer is a zero-copy view of the given bytes, if possible – Otherwise the bytes are copied instead
@@ -9,8 +9,7 @@ var ByteUtils = class {
 		return Buffer.copyBytesFrom(bytes);
 	}
 };
-//#endregion
-//#region src/util/TimeUnit.ts
+// src/util/TimeUnit.ts
 /**
 * Inspired by Java's `java.util.concurrent.TimeUnit`.
 *
@@ -59,13 +58,11 @@ var TimeUnit = class TimeUnit {
 		return TimeUnit.DAYS.convert(duration, this);
 	}
 };
-//#endregion
-//#region src/util/index.ts
+// src/util/index.ts
 var util_exports = /* @__PURE__ */ require_rolldown_runtime.__exportAll({
 	ByteUtils: () => ByteUtils,
 	TimeUnit: () => TimeUnit
 });
-//#endregion
 Object.defineProperty(exports, "ByteUtils", {
 	enumerable: true,
 	get: function() {
@@ -85,4 +82,4 @@ Object.defineProperty(exports, "util_exports", {
 	}
 });
 
-//# sourceMappingURL=util-BuK52hsg.cjs.map
+//# sourceMappingURL=util-BYqEobyM.cjs.map

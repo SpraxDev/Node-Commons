@@ -1,5 +1,5 @@
-import { t as __exportAll } from "./rolldown-runtime-D7D4PA-g.mjs";
-//#region src/util/ByteUtils.ts
+import { t as __exportAll } from "./rolldown-runtime-D8jQpDG7.mjs";
+// src/util/ByteUtils.ts
 var ByteUtils = class {
 	/**
 	* The returned Buffer is a zero-copy view of the given bytes, if possible – Otherwise the bytes are copied instead
@@ -9,8 +9,7 @@ var ByteUtils = class {
 		return Buffer.copyBytesFrom(bytes);
 	}
 };
-//#endregion
-//#region src/util/TimeUnit.ts
+// src/util/TimeUnit.ts
 /**
 * Inspired by Java's `java.util.concurrent.TimeUnit`.
 *
@@ -59,13 +58,11 @@ var TimeUnit = class TimeUnit {
 		return TimeUnit.DAYS.convert(duration, this);
 	}
 };
-//#endregion
-//#region src/util/index.ts
+// src/util/index.ts
 var util_exports = /* @__PURE__ */ __exportAll({
 	ByteUtils: () => ByteUtils,
 	TimeUnit: () => TimeUnit
 });
-//#endregion
 export { TimeUnit as n, ByteUtils as r, util_exports as t };
 
-//# sourceMappingURL=util-B-8AeUkq.mjs.map
+//# sourceMappingURL=util-DFr48ySo.mjs.map

@@ -1,5 +1,5 @@
 Object.defineProperty(exports, Symbol.toStringTag, { value: "Module" });
-const require_http = require("../http-CDiqpO12.cjs");
+const require_http = require("../http-BRo2EUk5.cjs");
 exports.HttpClient = require_http.HttpClient;
 Object.defineProperty(exports, "HttpClientEvents", {
 	enumerable: true,

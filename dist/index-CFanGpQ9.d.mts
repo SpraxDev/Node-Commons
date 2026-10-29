@@ -1,12 +1,9 @@
-//#region src/util/ByteUtils.d.ts
 declare class ByteUtils {
   /**
    * The returned Buffer is a zero-copy view of the given bytes, if possible – Otherwise the bytes are copied instead
    */
   static toBuffer(bytes: Uint8Array): Buffer<ArrayBuffer>;
 }
-//#endregion
-//#region src/util/TimeUnit.d.ts
 /**
  * Inspired by Java's `java.util.concurrent.TimeUnit`.
  *
@@ -35,6 +32,5 @@ declare class TimeUnit {
 declare namespace index_d_exports {
   export { ByteUtils, TimeUnit };
 }
-//#endregion
 export { TimeUnit as n, ByteUtils as r, index_d_exports as t };
-//# sourceMappingURL=index-C9jHMaq_.d.mts.map
+//# sourceMappingURL=index-CFanGpQ9.d.mts.map

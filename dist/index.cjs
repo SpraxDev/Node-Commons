@@ -1,10 +1,10 @@
 Object.defineProperty(exports, Symbol.toStringTag, { value: "Module" });
-const require_rolldown_runtime = require("./rolldown-runtime-C0BPl7ul.cjs");
-const require_http = require("./http-CDiqpO12.cjs");
-const require_util = require("./util-BuK52hsg.cjs");
+const require_rolldown_runtime = require("./rolldown-runtime-BW-eSwOZ.cjs");
+const require_http = require("./http-BRo2EUk5.cjs");
+const require_util = require("./util-BYqEobyM.cjs");
 let node_net = require("node:net");
 node_net = require_rolldown_runtime.__toESM(node_net, 1);
-//#region src/strings/StringUtils.ts
+// src/strings/StringUtils.ts
 var StringUtils_exports = /* @__PURE__ */ require_rolldown_runtime.__exportAll({ default: () => StringUtils });
 var StringUtils = class {
 	/**
@@ -56,8 +56,7 @@ var StringUtils = class {
 		});
 	}
 };
-//#endregion
-//#region src/strings/StringValidators.ts
+// src/strings/StringValidators.ts
 var StringValidators_exports = /* @__PURE__ */ require_rolldown_runtime.__exportAll({
 	EMAIL_PATTERN: () => EMAIL_PATTERN,
 	HOSTNAME_PATTERN: () => HOSTNAME_PATTERN,
@@ -94,7 +93,6 @@ var StringValidators = class {
 		return EMAIL_PATTERN.test(email);
 	}
 };
-//#endregion
 Object.defineProperty(exports, "StringUtils", {
 	enumerable: true,
 	get: function() {

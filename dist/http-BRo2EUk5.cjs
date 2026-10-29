@@ -1,7 +1,9 @@
-import { t as __exportAll } from "./rolldown-runtime-D7D4PA-g.mjs";
-import * as Undici from "undici";
-import Os from "node:os";
-//#region src/http/HttpRequest.ts
+const require_rolldown_runtime = require("./rolldown-runtime-BW-eSwOZ.cjs");
+let undici = require("undici");
+undici = require_rolldown_runtime.__toESM(undici, 1);
+let node_os = require("node:os");
+node_os = require_rolldown_runtime.__toESM(node_os, 1);
+// src/http/HttpRequest.ts
 var HttpRequest = class {
 	url;
 	options;
@@ -12,8 +14,7 @@ var HttpRequest = class {
 		this.requestFlowPersistentData = requestFlowPersistentData;
 	}
 };
-//#endregion
-//#region src/http/HttpResponse.ts
+// src/http/HttpResponse.ts
 var HttpResponse = class HttpResponse {
 	statusCode;
 	headers;
@@ -47,9 +48,8 @@ var HttpResponse = class HttpResponse {
 		return parsedHeaders;
 	}
 };
-//#endregion
-//#region src/http/client/HttpClientEvents.ts
-var HttpClientEvents_exports = /* @__PURE__ */ __exportAll({
+// src/http/client/HttpClientEvents.ts
+var HttpClientEvents_exports = /* @__PURE__ */ require_rolldown_runtime.__exportAll({
 	PostRequestEvent: () => PostRequestEvent,
 	PreRequestEvent: () => PreRequestEvent
 });
@@ -67,8 +67,7 @@ var PostRequestEvent = class {
 		this.response = response;
 	}
 };
-//#endregion
-//#region src/http/client/HttpClient.ts
+// src/http/client/HttpClient.ts
 var HttpClient = class {
 	eventListener = {
 		pre: [],
@@ -91,8 +90,7 @@ var HttpClient = class {
 		throw new Error(`Unknown event type: ${event}`);
 	}
 };
-//#endregion
-//#region src/http/client/UndiciHttpClient.ts
+// src/http/client/UndiciHttpClient.ts
 var UndiciHttpClient = class extends HttpClient {
 	userAgent;
 	agent;
@@ -115,7 +113,7 @@ var UndiciHttpClient = class extends HttpClient {
 	async request(request) {
 		await this.emitEvent(new PreRequestEvent(request));
 		const dispatcher = this.selectDispatcher(request);
-		const response = await Undici.request(request.url, {
+		const response = await undici.request(request.url, {
 			dispatcher,
 			method: request.options.method,
 			query: request.options.query,
@@ -127,7 +125,7 @@ var UndiciHttpClient = class extends HttpClient {
 		return httpResponse;
 	}
 	selectDispatcher(_request) {
-		if (this.agent === void 0) this.agent = new Undici.Agent(this.getDefaultAgentOptions());
+		if (this.agent === void 0) this.agent = new undici.Agent(this.getDefaultAgentOptions());
 		return this.agent;
 	}
 	getDefaultAgentOptions() {
@@ -145,19 +143,17 @@ var UndiciHttpClient = class extends HttpClient {
 		return mergedHeaders;
 	}
 };
-//#endregion
-//#region src/http/util/UserAgentGenerator.ts
+// src/http/util/UserAgentGenerator.ts
 var UserAgentGenerator = class {
 	static generate(appName, appVersion, includeSystemInfo = true, infoOrAppUrl) {
 		let userAgent = `${appName}/${appVersion}`;
-		if (includeSystemInfo) userAgent += ` (${Os.type()}; ${process.arch}; ${process.platform})`;
+		if (includeSystemInfo) userAgent += ` (${node_os.default.type()}; ${process.arch}; ${process.platform})`;
 		if (infoOrAppUrl != null) userAgent += ` (+${infoOrAppUrl})`;
 		return userAgent;
 	}
 };
-//#endregion
-//#region src/http/index.ts
-var http_exports = /* @__PURE__ */ __exportAll({
+// src/http/index.ts
+var http_exports = /* @__PURE__ */ require_rolldown_runtime.__exportAll({
 	HttpClient: () => HttpClient,
 	HttpClientEvents: () => HttpClientEvents_exports,
 	HttpRequest: () => HttpRequest,
@@ -165,7 +161,47 @@ var http_exports = /* @__PURE__ */ __exportAll({
 	UndiciHttpClient: () => UndiciHttpClient,
 	UserAgentGenerator: () => UserAgentGenerator
 });
-//#endregion
-export { HttpClientEvents_exports as a, HttpClient as i, UserAgentGenerator as n, HttpResponse as o, UndiciHttpClient as r, HttpRequest as s, http_exports as t };
+Object.defineProperty(exports, "HttpClient", {
+	enumerable: true,
+	get: function() {
+		return HttpClient;
+	}
+});
+Object.defineProperty(exports, "HttpClientEvents_exports", {
+	enumerable: true,
+	get: function() {
+		return HttpClientEvents_exports;
+	}
+});
+Object.defineProperty(exports, "HttpRequest", {
+	enumerable: true,
+	get: function() {
+		return HttpRequest;
+	}
+});
+Object.defineProperty(exports, "HttpResponse", {
+	enumerable: true,
+	get: function() {
+		return HttpResponse;
+	}
+});
+Object.defineProperty(exports, "UndiciHttpClient", {
+	enumerable: true,
+	get: function() {
+		return UndiciHttpClient;
+	}
+});
+Object.defineProperty(exports, "UserAgentGenerator", {
+	enumerable: true,
+	get: function() {
+		return UserAgentGenerator;
+	}
+});
+Object.defineProperty(exports, "http_exports", {
+	enumerable: true,
+	get: function() {
+		return http_exports;
+	}
+});
 
-//# sourceMappingURL=http-DX0Lk-l1.mjs.map
+//# sourceMappingURL=http-BRo2EUk5.cjs.map

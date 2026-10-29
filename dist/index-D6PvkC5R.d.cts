@@ -1,5 +1,4 @@
 import * as Undici from "undici";
-//#region src/http/HttpResponse.d.ts
 declare class HttpResponse {
   readonly statusCode: number;
   readonly headers: Map<string, string | string[]>;
@@ -29,8 +28,6 @@ declare class PostRequestEvent {
   readonly response: HttpResponse;
   constructor(request: HttpRequest, response: HttpResponse);
 }
-//#endregion
-//#region src/http/client/HttpClient.d.ts
 type BaseRequestOptions = {
   headers?: {
     [key: string]: string;
@@ -59,16 +56,12 @@ declare abstract class HttpClient {
   addEventListener(event: "preRequest", callback: (event: PreRequestEvent) => void | Promise<void>): void;
   addEventListener(event: "postRequest", callback: (event: PostRequestEvent) => void | Promise<void>): void;
 }
-//#endregion
-//#region src/http/HttpRequest.d.ts
 declare class HttpRequest {
   url: string;
   options: FullRequestOptions;
   readonly requestFlowPersistentData: Record<string, unknown>;
   constructor(url: string, options: FullRequestOptions, requestFlowPersistentData?: Record<string, unknown>);
 }
-//#endregion
-//#region src/http/client/UndiciHttpClient.d.ts
 declare class UndiciHttpClient extends HttpClient {
   protected userAgent: string;
   private agent?;
@@ -80,14 +73,11 @@ declare class UndiciHttpClient extends HttpClient {
   protected getDefaultAgentOptions(): Undici.Agent.Options;
   private mergeWithDefaultHeaders;
 }
-//#endregion
-//#region src/http/util/UserAgentGenerator.d.ts
 declare class UserAgentGenerator {
   static generate(appName: string, appVersion: string, includeSystemInfo?: boolean, infoOrAppUrl?: string): string;
 }
 declare namespace index_d_exports {
   export { FullRequestOptions, GetRequestOptions, HttpClient, HttpClientEvents_d_exports as HttpClientEvents, HttpRequest, HttpResponse, PostRequestOptions, UndiciHttpClient, UserAgentGenerator };
 }
-//#endregion
 export { FullRequestOptions as a, PostRequestOptions as c, HttpRequest as i, HttpClientEvents_d_exports as l, UserAgentGenerator as n, GetRequestOptions as o, UndiciHttpClient as r, HttpClient as s, index_d_exports as t, HttpResponse as u };
-//# sourceMappingURL=index-DgVNemVB.d.mts.map
+//# sourceMappingURL=index-D6PvkC5R.d.cts.map
