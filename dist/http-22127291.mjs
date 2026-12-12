@@ -1,4 +1,4 @@
-import { t as __exportAll } from "./rolldown-runtime-D8jQpDG7.mjs";
+import { t as __exportAll } from "./rolldown-runtime-0adef0f9.mjs";
 import * as Undici from "undici";
 import Os from "node:os";
 // src/http/HttpRequest.ts
@@ -161,4 +161,4 @@ var http_exports = /* @__PURE__ */ __exportAll({
 });
 export { HttpClientEvents_exports as a, HttpClient as i, UserAgentGenerator as n, HttpResponse as o, UndiciHttpClient as r, HttpRequest as s, http_exports as t };
 
-//# sourceMappingURL=http-BZOYj0i6.mjs.map
+//# sourceMappingURL=http-22127291.mjs.map

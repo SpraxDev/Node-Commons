@@ -80,4 +80,3 @@ declare namespace index_d_exports {
   export { FullRequestOptions, GetRequestOptions, HttpClient, HttpClientEvents_d_exports as HttpClientEvents, HttpRequest, HttpResponse, PostRequestOptions, UndiciHttpClient, UserAgentGenerator };
 }
 export { FullRequestOptions as a, PostRequestOptions as c, HttpRequest as i, HttpClientEvents_d_exports as l, UserAgentGenerator as n, GetRequestOptions as o, UndiciHttpClient as r, HttpClient as s, index_d_exports as t, HttpResponse as u };
-//# sourceMappingURL=index-D6PvkC5R.d.mts.map

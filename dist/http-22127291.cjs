@@ -1,7 +1,7 @@
-const require_rolldown_runtime = require("./rolldown-runtime-BW-eSwOZ.cjs");
+const require_rolldown_runtime = require("./rolldown-runtime-0adef0f9.cjs");
 let undici = require("undici");
-undici = require_rolldown_runtime.__toESM(undici, 1);
 let node_os = require("node:os");
+undici = require_rolldown_runtime.__toESM(undici, 1);
 node_os = require_rolldown_runtime.__toESM(node_os, 1);
 // src/http/HttpRequest.ts
 var HttpRequest = class {
@@ -204,4 +204,4 @@ Object.defineProperty(exports, "http_exports", {
 	}
 });
 
-//# sourceMappingURL=http-BRo2EUk5.cjs.map
+//# sourceMappingURL=http-22127291.cjs.map
